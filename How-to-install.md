@@ -31,3 +31,5 @@ Before installing GuessIt, make sure you can access `python` and `pip` from Comm
 You can open up Moviebase and click *Tools->Settings* and move to *Component* tab to see which component is currently installed. Click *Detect* to check.
 
 ![check](https://image.ibb.co/jkAec6/Moviebase_2017_12_20_13_42_37.png)
+
+Actually you don't need ImageMagick, it is a sreenshot of old version of Moviebase!
